@@ -1,7 +1,6 @@
 # Diffusion-based Image Colorization
 
-Dự án này triển khai **mô hình Diffusion có điều kiện** để tô màu ảnh đen–trắng: đầu vào là **kênh độ sáng L** (ảnh xám) và đầu ra là **hai kênh màu a,b** trong không gian màu **Lab**. Ý tưởng bám theo hướng tiếp cận kiểu *Palette: Image-to-Image Diffusion Models*, áp dụng cho bài toán **Image Colorization**. :contentReference[oaicite:0]{index=0}
-
+Dự án này triển khai **mô hình Diffusion có điều kiện** để tô màu ảnh đen–trắng: đầu vào là **kênh độ sáng L** (ảnh xám) và đầu ra là **hai kênh màu a,b** trong không gian màu **Lab**. Ý tưởng bám theo hướng tiếp cận kiểu *Palette: Image-to-Image Diffusion Models*.
 ---
 
 ## 1) Bài toán & Ý tưởng chính
